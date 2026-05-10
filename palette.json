@@ -1,0 +1,13 @@
+{
+  "primary":   "#005C6B",
+  "secondary": "#3E7D34",
+  "accent":    "#00A200",
+  "ink":       "#333333",
+  "paper":     "#FFFFFF",
+  "surface":   "#F4F4F4",
+  "warmYellow":"#FFC82C",
+  "peach":     "#FFA157",
+  "rose":      "#C8848F",
+  "borderMuted":"#5F6062",
+  "risk": { "green": "#2F9E63", "amber": "#D99A3A", "red": "#C44E52" }
+}

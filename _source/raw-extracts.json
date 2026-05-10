@@ -1,0 +1,173 @@
+{
+  "scrape_metadata": {
+    "agent": "portal.research.brand-scout",
+    "date": "2026-05-10",
+    "source_pages": [
+      "https://www.nuffieldhealth.com",
+      "https://www.nuffieldhealth.com/about-us",
+      "https://www.nuffieldhealth.com/corporate-healthcare",
+      "https://www.nuffieldhealth.com/health-assessments",
+      "https://www.nuffieldhealth.com/about-us/media-centre/press-releases"
+    ],
+    "tools_used": [
+      "mcp__firecrawl__firecrawl_scrape (formats: branding, rawHtml, links)",
+      "mcp__firecrawl__firecrawl_search",
+      "curl (binary downloads)"
+    ]
+  },
+
+  "colors_observed": {
+    "from_firecrawl_branding_extractor": {
+      "primary":     "#3E7D34",
+      "secondary":   "#005C6B",
+      "accent":      "#00A200",
+      "background":  "#FFFFFF",
+      "textPrimary": "#00A200",
+      "link":        "#00A200",
+      "buttonPrimary_consumer": { "bg": "#3E7D34", "fg": "#FFFFFF", "borderRadius": "48px" },
+      "buttonPrimary_corporate": { "bg": "#00A200", "fg": "#FFFFFF", "borderRadius": "0px" },
+      "input_text": "#5F6062",
+      "input_borderRadius": "38px",
+      "confidence_overall": 0.925
+    },
+    "literal_hex_in_homepage_html": [
+      { "hex": "#333333", "count": 2, "role_guess": "body text fallback" },
+      { "hex": "#F4F4F4", "count": 2, "role_guess": "neutral background" },
+      { "hex": "#FFFFFF", "count": 2, "role_guess": "white" },
+      { "hex": "#00A200", "count": 1, "role_guess": "accent / link" },
+      { "hex": "#FFC82C", "count": 1, "role_guess": "yellow accent / highlight" },
+      { "hex": "#008700", "count": 1, "role_guess": "hover/dark variant of accent" }
+    ],
+    "rgb_usages_in_homepage_html": [
+      { "rgb": "rgb(10, 92, 106)",   "hex": "#0A5C6A", "count": 3, "role_guess": "deep teal — primary brand colour (highest signal)" },
+      { "rgb": "rgb(0, 92, 107)",    "hex": "#005C6B", "count": 1, "role_guess": "secondary teal (matches branding extractor)" },
+      { "rgb": "rgb(62, 125, 52)",   "hex": "#3E7D34", "count": 1, "role_guess": "primary forest green CTA" },
+      { "rgb": "rgb(255, 161, 87)",  "hex": "#FFA157", "count": 1, "role_guess": "peach / warm accent" },
+      { "rgb": "rgb(200, 132, 143)", "hex": "#C8848F", "count": 1, "role_guess": "dusty pink accent" },
+      { "rgb": "rgb(200, 133, 144)", "hex": "#C88590", "count": 1, "role_guess": "dusty pink accent (variant)" },
+      { "rgb": "rgba(172, 53, 0, 1)","hex": "#AC3500", "count": 1, "role_guess": "burnt orange — alert / error?" },
+      { "rgb": "rgb(235, 242, 254)", "hex": "#EBF2FE", "count": 1, "role_guess": "pale blue tint" },
+      { "rgb": "rgb(81, 81, 81)",    "hex": "#515151", "count": 1, "role_guess": "mid-grey body text" },
+      { "rgb": "rgb(217, 217, 217)", "hex": "#D9D9D9", "count": 1, "role_guess": "neutral border" },
+      { "rgb": "rgb(230, 230, 230)", "hex": "#E6E6E6", "count": 1, "role_guess": "neutral border" },
+      { "rgb": "rgb(250, 250, 250)", "hex": "#FAFAFA", "count": 1, "role_guess": "off-white background" },
+      { "rgb": "rgb(0, 0, 0)",       "hex": "#000000", "count": 1, "role_guess": "black" },
+      { "rgb": "rgb(255, 255, 255)", "hex": "#FFFFFF", "count": 1, "role_guess": "white" }
+    ]
+  },
+
+  "fonts": {
+    "custom_self_hosted": [
+      {
+        "family": "NuffieldSans",
+        "weight": "400 (Regular)",
+        "url": "https://www.nuffieldhealth.com/assets/dist/fonts/NuffieldSans-Regular-7f88adab.woff",
+        "saved_to": "_source/NuffieldSans-Regular.woff",
+        "format": "woff",
+        "size_bytes": 27688
+      },
+      {
+        "family": "NuffieldSans",
+        "weight": "700 (Bold)",
+        "url": "https://www.nuffieldhealth.com/assets/dist/fonts/NuffieldSans-Bold-fa61a48a.woff",
+        "saved_to": "_source/NuffieldSans-Bold.woff",
+        "format": "woff",
+        "size_bytes": 27480
+      }
+    ],
+    "font_family_references_inferred_by_firecrawl": [
+      { "family": "Poppins",  "role": "body",    "confirmed": false, "note": "Reported by branding extractor across all pages but no Google Fonts <link> found in cached HTML; could be self-hosted under same /assets/dist/fonts/ path or loaded via JS." },
+      { "family": "Nuffield", "role": "heading", "confirmed": true,  "note": "Maps to the self-hosted NuffieldSans .woff files." },
+      { "family": "Arial",    "role": "fallback","confirmed": true,  "note": "Single occurrence in inline style — fallback only." },
+      { "family": "Helvetica","role": "fallback","confirmed": true,  "note": "Detected on press-releases page only — fallback." }
+    ],
+    "google_fonts_links_found": [],
+    "at_font_face_blocks_found_in_inline_html": 0,
+    "type_scale_observed": {
+      "h1": "48px",
+      "h2": "30-36px (varies by template)",
+      "body": "20px"
+    }
+  },
+
+  "logos": [
+    {
+      "url": "https://www.nuffieldhealth.com/assets/dist/images/logo_inverse.svg",
+      "saved_to": "_source/logo_inverse.svg",
+      "variant": "inverse / white-on-dark",
+      "format": "svg",
+      "viewBox": "0 0 145 48",
+      "fill": "#FEFEFE",
+      "alt": "Nuffield Health",
+      "linksTo": "https://www.nuffieldhealth.com/",
+      "notes": "Sketch 41-generated. Single-colour wordmark. No dark-on-light variant exposed at /assets/dist/images/."
+    },
+    {
+      "url": "https://www.nuffieldhealth.com/favicon.ico",
+      "saved_to": "_source/favicon.ico",
+      "variant": "favicon",
+      "format": "ico"
+    },
+    {
+      "url": "https://www.nuffieldhealth.com/android-chrome-192x192.png",
+      "saved_to": null,
+      "variant": "PWA icon 192x192",
+      "format": "png",
+      "notes": "Not downloaded — referenced via meta but not critical for portal theming."
+    }
+  ],
+
+  "hero_imagery_examples": [
+    {
+      "url": "https://www.nuffieldhealth.com/local/1b/fb/bd86141e4565a22297a44994a6b3/how-you-feel-tomorrow-starts-today-1.jpg",
+      "saved_to": "_source/og-hero.jpg",
+      "context": "Open Graph card / canonical hero across all pages",
+      "strapline": "How you feel tomorrow starts today",
+      "style_notes": "Bright, naturalistic, daylit; real-people aesthetic; warm skin tones."
+    },
+    {
+      "url": "https://www.nuffieldhealth.com/local/c1/a3/91cca7c64baf920ecf9e4fa7a6cd/health-assessments.png",
+      "context": "Homepage 'health-assessments' card",
+      "style_notes": "Lifestyle / activity photography."
+    },
+    {
+      "url": "https://www.nuffieldhealth.com/local/fd/5d/5a2aa9ec415f9bfc40c141d46a7b/physiotherapy.jpg",
+      "context": "Homepage physiotherapy card",
+      "style_notes": "Clinical scene with member, soft daylight."
+    },
+    {
+      "url": "https://www.nuffieldhealth.com/local/ca/6b/72936a9c4bb591fbac6f46c4d01c/programmes-for-all.png",
+      "context": "Homepage 'programmes for all' card",
+      "style_notes": "Group fitness, multi-generational members."
+    },
+    {
+      "url": "https://www.nuffieldhealth.com/local/d2/01/571af01241a6af87658e8edaa5ac/blood-tests.png",
+      "context": "Homepage blood-tests card",
+      "style_notes": "Clinical scene, controlled lighting."
+    }
+  ],
+
+  "section_icons_white_svg_on_teal_panels": [
+    "https://www.nuffieldhealth.com/local/50/6b/fbc4e80444488262677d1f4b9195/hospital.svg",
+    "https://www.nuffieldhealth.com/local/73/f3/a0fcd6754dd1a5e8cfa121e23130/services.svg",
+    "https://www.nuffieldhealth.com/local/77/ab/3585f06c47e98151501c0a81498e/advice.svg",
+    "https://www.nuffieldhealth.com/local/85/47/a87477e5407ab20952a97a6aa142/gyms.svg"
+  ],
+
+  "design_tokens_inferred": {
+    "borderRadius_button_pill":     "48px",
+    "borderRadius_input_pill":      "38px",
+    "borderRadius_button_corporate":"0px",
+    "spacing_baseUnit":             4,
+    "shadow":                       "none",
+    "framework":                    "bootstrap (per firecrawl heuristic)"
+  },
+
+  "open_questions_for_brand_extractor": [
+    "Confirm whether Poppins is actually loaded (the branding-extractor heuristic claims so but no Google Fonts <link> found). May need to fetch the main CSS bundle directly.",
+    "No public dark-on-light logo variant was retrievable. Brand-extractor should either generate one by recolouring fill #FEFEFE → primary teal, or flag it as a request to Nuffield marketing.",
+    "No formal brand guideline / styleguide page exists publicly (confirmed via firecrawl_search). The AR19 brand-leadership PDF is text-only.",
+    "Two CTA systems coexist: rounded forest-green pill (consumer/B2C) vs square bright-green rectangle (corporate/B2B). Portal should pick one based on audience.",
+    "Frequency analysis suggests #0A5C6A (deep teal) is the strongest brand colour by appearance count, while #3E7D34 (forest green) is the dominant CTA. Recommend teal as portal primary surface and green as primary action."
+  ]
+}

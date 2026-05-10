@@ -1,0 +1,18 @@
+:root {
+  --brand-primary: #005C6B;
+  --brand-secondary: #3E7D34;
+  --brand-accent: #00A200;
+  --brand-ink: #333333;
+  --brand-paper: #FFFFFF;
+  --brand-surface: #F4F4F4;
+  --brand-warm-yellow: #FFC82C;
+  --brand-peach: #FFA157;
+  --brand-rose: #C8848F;
+  --brand-border-muted: #5F6062;
+  --risk-green: #2F9E63;
+  --risk-amber: #D99A3A;
+  --risk-red: #C44E52;
+  --review-accent: #FFA157;
+  --font-display: 'Poppins';
+  --font-sans: 'Poppins';
+}
